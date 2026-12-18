@@ -2,93 +2,49 @@
 
 ### Aspiring Software Engineer | Java | Python | Spring Boot
 
-I am an MCA graduate with a strong interest in software engineering, application development, and emerging technologies.
+I am an MCA graduate passionate about software engineering, application development, and emerging technologies.
 
-I enjoy understanding software concepts, developing practical applications, solving real-world problems, and continuously improving my technical skills through hands-on learning and development.
-
-## 👨‍💻 About Me
-
-- 🎓 MCA Graduate.
-- 💻 Interested in Software Engineering and Full-Stack Development.
-- 🌱 Continuously improving my programming and development skills.
-- 🔍 Exploring backend development, databases, and software architecture.
-- 🚀 Focused on building practical applications and solving real-world problems.
+I enjoy understanding software internals, solving real-world problems, and developing efficient software applications.
 
 ## 🛠️ Technical Skills
 
-### Programming Languages
+**Programming Languages**
 
-- Java
-- Python
-- C
-- C++
-- JavaScript
+`C` `C++` `Java` `Python` `JavaScript`
 
-### Web Technologies
+**Web Technologies**
 
-- HTML
-- CSS
-- JavaScript
+`HTML` `CSS` `JavaScript` `REST API`
 
-### Frameworks & Technologies
+**Frameworks & Libraries**
 
-- Spring Boot
-- Spring Framework
-- REST API (Learning)
-- MongoDB Integration
+`Spring Boot` `Spring Framework` `Spring Data JPA` `Hibernate`
 
-### Databases
+**Databases**
 
-- MongoDB
-- SQL / MySQL
-- PostgreSQL (Exploring)
+`MySQL` `MongoDB` `PostgreSQL`
 
-### Development Tools
+**Development Tools**
 
-- Git
-- GitHub
-- IntelliJ IDEA
-- Visual Studio Code
-- Docker
+`Git` `GitHub` `IntelliJ IDEA` `Visual Studio Code` `Docker` `Postman` `Maven`
 
-### Technical Domains
+**Technical Domains**
 
-- Object-Oriented Programming (OOP)
-- Backend Development
-- Full-Stack Development Fundamentals
-- Database Management
-- Software Development
-- Problem Solving
+`Data Structures & Algorithms` `OOP` `Backend Development` `Full-Stack Development` `System Design` `Software Development`
 
-## 📂 Featured Projects
+## 🚀 Currently Exploring
 
-- **Ecommerce** – E-commerce web application.
-- **Vaultbank** – Banking-related web application.
-- **Weather** – Weather information web application.
-- **Student Performance System using AI/ML** – Student performance analysis project.
-- **Daily Coding Practice** – Programming exercises and problem-solving.
-
-## 📚 Currently Exploring
-
-- Advanced Java Programming
-- Spring Boot & REST API Development
-- Backend Architecture
-- Database Design and Management
+- Advanced System Design
+- Cloud Computing
 - Docker & Containerization
 - Microservices Architecture
-- System Design
 - Python Automation
-- Artificial Intelligence & Machine Learning
-
-## 🎯 Career Objective
-
-To grow as a software engineer by developing strong technical foundations, building scalable applications, learning modern technologies, and contributing to meaningful software solutions.
+- Generative AI & Agentic AI
 
 ## 🤝 Connect With Me
 
-- LinkedIn: [Kiran Takawane](https://www.linkedin.com/in/kiran-takawane/)
-- GitHub: [@kiran-999](https://github.com/kiran-999)
+[LinkedIn](https://www.linkedin.com/in/kiran-takawane/) · [GitHub](https://github.com/kiran-999)
 
 ---
 
-**Always Learning | Building | Improving** 🚀
+*Always Learning. Always Building.* 🚀
